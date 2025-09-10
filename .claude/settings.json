@@ -1,0 +1,12 @@
+{
+  "allowedTools": [
+    "Edit",
+    "Read", 
+    "Write",
+    "Bash(task-master *)",
+    "Bash(git *)",
+    "Bash(npm *)",
+    "mcp__task_master_ai__*"
+  ],
+  "mcpDebug": false
+}
